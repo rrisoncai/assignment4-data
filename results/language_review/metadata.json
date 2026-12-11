@@ -1,0 +1,29 @@
+{
+  "source": "data/example.warc.sample.gz",
+  "population": "HTTP response records in the downloaded WARC prefix, not all Common Crawl",
+  "population_size": 210,
+  "seed": 42,
+  "sample_size": 20,
+  "response_numbers": [
+    7,
+    8,
+    9,
+    23,
+    24,
+    27,
+    29,
+    36,
+    56,
+    58,
+    60,
+    63,
+    71,
+    109,
+    140,
+    152,
+    164,
+    174,
+    189,
+    190
+  ]
+}

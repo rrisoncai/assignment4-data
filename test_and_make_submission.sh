@@ -25,6 +25,7 @@ zip -r "$output_file" . \
     -x '*.err' \
     -x '.git*' \
     -x '.venv/*' \
+    -x 'data/*' \
     -x '*.bin' \
     -x '*.pt' \
     -x '*.pth'
