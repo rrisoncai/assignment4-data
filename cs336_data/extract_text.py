@@ -9,5 +9,5 @@ def extract_text_from_html_bytes(html_bytes: bytes) -> str:
         html = html_bytes.decode("utf-8")
     except UnicodeDecodeError:
         encoding = detect_encoding(html_bytes)
-        html = html_bytes.decode(encoding)
+        html = html_bytes.decode(encoding, errors="replace")
     return extract_plain_text(html)
